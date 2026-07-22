@@ -275,7 +275,7 @@ module "my_redirect" {
 }
 ```
 
-Applying this **will take a very long time**, because both ACM and especially CloudFront are quite slow to update. After that, both `http://go.example.com` and `https://go.example.com` should redirect clients to `https://www.futurice.com/careers/`.
+Applying this **will take a very long time**, because both ACM and especially CloudFront are quite slow to update. After that, both `https://go.example.com` and `https://go.example.com` should redirect clients to `https://www.futurice.com/careers/`.
 
 <!-- terraform-docs:begin -->
 ## Inputs
@@ -464,7 +464,7 @@ resource "docker_container" "nginx" {
 }
 
 output "test_link" {
-  value = "http://${module.my_host.public_ip}/"
+  value = "https://${module.my_host.public_ip}/"
 }
 ```
 
@@ -1541,7 +1541,7 @@ module "my_docker_compose" {
 }
 
 output "test_link" {
-  value = "http://${module.my_host.public_ip}/"
+  value = "https://${module.my_host.public_ip}/"
 }
 ```
 
